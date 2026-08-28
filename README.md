@@ -1,7 +1,20 @@
-# CV Web - Santiago Gabriel Rentería Hernández
+# Web CV - Santiago Gabriel Rentería Hernández
 
-Sitio web profesional publicado con GitHub Pages.
+Minimal, formal static website for GitHub Pages.
 
-URL esperada: https://renteriasantiago1805.github.io/proyecto/
+Public URL:
 
-Este repositorio contiene una versión web del CV y el PDF descargable.
+https://renteriasantiago1805.github.io/proyecto/
+
+## Main files
+
+- `index.html`: English Web CV content.
+- `styles.css`: minimal responsive design.
+- `script.js`: automatic footer year.
+- `CV_Santiago_Gabriel_Renteria_Hernandez.pdf`: downloadable English CV.
+- `assets/profile-photo.jpg`: profile photo used only on the web page.
+
+## Pending updates
+
+- Add real repositories in the projects section.
+- Add screenshots or live demos when projects are available.
